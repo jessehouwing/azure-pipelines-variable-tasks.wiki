@@ -2,5 +2,5 @@
 
 These two simple Build and Release tasks allow you to manipulate the variables of your running Build.
 
- * Set variable
- * Expand variable(s)
+ * [Set Variable](https://github.com/jessehouwing/vsts-variable-tasks/wiki/Set-Variable)
+ * [Expand Variable(s)](https://github.com/jessehouwing/vsts-variable-tasks/wiki/Expand-Variable)
