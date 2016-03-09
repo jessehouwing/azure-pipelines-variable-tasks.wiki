@@ -6,7 +6,7 @@ When you define a variable in the Variables screen and use other variables as va
 
 | Variable             | Value                                                      |
 | -------------------- | ---------------------------------------------------------- |
-| Build.DropLocation   | \\share\drops\$(Build.DefinitionName)\$(Build.BuildNumber) |
+| Build.DropLocation   | \\\\share\drops\$(Build.DefinitionName)\$(Build.BuildNumber) |
 
 By adding the Expand variable(s) task to the top of your workflow, it will take care of the expansion, so any task below it will receive the value you're after.
 
