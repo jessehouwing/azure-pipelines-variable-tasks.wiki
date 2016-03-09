@@ -15,4 +15,4 @@ By adding the Expand variable(s) task to the top of your workflow, it will take 
 The task has limited support for recursive nesting. Depending on the complexity of your nesting, the task may not fully expand your variables.
 
 ### Configuration
-* **Variable Name(s)** - Specify one or more variable names, separated by `,`, `;` or newline. Do not add `$(..)`, as this will not use the variable name, but its value.
+* **Variable Name(s)** - Specify one or more variable names, separated by `,`, `;` or newline. Do not add `$(..)`, as this will not use the variable name, but its value. Enter `*` to expand all variables.
