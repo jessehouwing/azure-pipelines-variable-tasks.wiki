@@ -2,7 +2,7 @@ When the extension doesn't do what you want it to do and you need my help, it ma
 
  * Note the taskversion (I always place the version next to the More Information link below the task configuration).
  * Check that your account is running the latest version of the task by comparing the version [on the marketplace](https://marketplace.visualstudio.com/items?itemName=jessehouwing.jessehouwing-vsts-variable-tasks) with the one on your task. To get the latest version try:
-  * Editing any task parameter and save the build definition.
+  * Editing any task parameter and save the build definition. Then refresh the page.
   * Uninstall/install the extension for in your account settings.
  * Turn on debug logging on the Build Definition by adding/setting the `System.Debug` variable of the build definition to `true`.
  * Run the build again and copy the full logs for the step.
