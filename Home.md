@@ -4,6 +4,7 @@ These two simple Build and Release tasks allow you to manipulate the variables o
 
  * [Set Variable](https://github.com/jessehouwing/vsts-variable-tasks/wiki/Set-Variable)
  * [Expand Variable(s)](https://github.com/jessehouwing/vsts-variable-tasks/wiki/Expand-Variable)
+ * [Transform Value and Assign to Variable](https://github.com/jessehouwing/vsts-variable-tasks/wiki/Transform-Variable) (aka Advanced Set)
 
 ## Install the Variable Toolkit to you account
 
