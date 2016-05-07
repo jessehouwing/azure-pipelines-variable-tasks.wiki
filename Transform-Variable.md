@@ -12,6 +12,8 @@ With this task you'll be able to apply some basic operations when assigning a va
 * **Change case**
 * **Pad**
 
+**Note** Manipulations will be execute din the displayed order. There is no way to change the order.
+
 ### Transformation
 Optionally the value can be transformed (escaped/encoded):
 * **Method**
