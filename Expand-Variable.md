@@ -16,3 +16,7 @@ The task has limited support for recursive nesting. Depending on the complexity 
 
 ### Configuration
 * **Variable Name(s)** - Specify one or more variable names, separated by `,`, `;` or newline. Do not add `$(..)`, as this will not use the variable name, but its value. Enter `*` to expand all variables.
+
+## Compatibility
+
+This task relies on features only available in the Windows Powershell task host and can't be made available on other platforms.
