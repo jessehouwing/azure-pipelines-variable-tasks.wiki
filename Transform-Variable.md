@@ -13,11 +13,11 @@ With this task you'll be able to apply some basic operations when assigning a va
 * **Pad**
 
 ### Transformation
-Optionally the value can be transformed (escaped/encoded) using one of the following methods:
-* Base64
-* Uri
-* Uri Component
-* Slashes
-
+Optionally the value can be transformed (escaped/encoded):
+* **Method**
+ * Base64
+ * Uri
+ * Uri Component
+ * Slashes
 * **Direction** - Choose whether to encode or decode the value.
 * **Apply Transformation** - Choose whether to apply the transformation before Manipulations or after. generally you'd apply the transformation Before in case you're decoding a value and after if you're encoding.
