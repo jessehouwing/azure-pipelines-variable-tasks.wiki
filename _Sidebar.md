@@ -1,3 +1,5 @@
+![Icon](https://raw.githubusercontent.com/jessehouwing/vsts-variable-tasks/master/extension/images/extension-icon.png)
+
 * [Home](https://github.com/jessehouwing/vsts-variable-tasks/wiki)
 * Tasks
  * [Expand Variable](https://github.com/jessehouwing/vsts-variable-tasks/wiki/Expand-Variable)
